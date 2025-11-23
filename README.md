@@ -1,11 +1,22 @@
-<div align="center">
+# Nepal Connect Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Overview
+Nepal Connect Platform is a comprehensive digital hub designed to connect Nepali communities, promote local businesses, and showcase cultural events. It is a direct adaptation of the Naija Connect Platform, tailored specifically for the demographics and culture of Nepal.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+- **Framework**: React 18
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Fonts**: Poppins (Primary), Noto Sans Devanagari (Secondary)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Visual Identity
+- **Primary Color**: #004d40 (Himalayan Green)
+- **Secondary Color**: #f57c00 (Saffron Orange)
+- **Accent Color**: #0288d1 (Sky Blue)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Structure
+- **Navbar**: Sticky, brand-focused, responsive.
+- **Hero**: Immersive Himalayan imagery with search functionality.
+- **Home Page**: Aggregates Events, Communities, and Businesses.
+- **Components**: Modular Cards for reusability.
